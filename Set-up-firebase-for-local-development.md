@@ -8,4 +8,10 @@
 ![Step 3](images/firebase_step3.png)
 
 ## Step 4: Copy the config details
+
+Create a file name .env in the root of the project and add these properties
 ![Step 4](images/firebase_step4.png)
+
+
+
+Ref: https://github.com/luggit/react-native-config
