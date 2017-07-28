@@ -1,0 +1,2 @@
+# React native environment setup
+React native environment setup is being well explained at [HERE](https://facebook.github.io/react-native/docs/getting-started.html) under > Building Projects with Native Code
