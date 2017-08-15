@@ -2,21 +2,21 @@ Nesta secão você encontrará uma breve introdução à ES6, React, Redux, Reac
 
 # Caronaboard
 Uma das caracteristicas de um projeto React Native é termos um número consideravél de dependencias externas. Procuramos fazer uso de bibliotecas que sejam bem documentadas e de facil entendimento, abaixo você encontra uma breve descrição de cada dependência e o link para consultar a documentação.
-## Firebase
+### Firebase
 [Firebase](https://firebase.google.com/docs/reference/js/) é uma plataforma que fornece alguns serviços comuns à aplicações mobile, para que possamos mover mais rapidamente. Atualmente usamos o serviço de banco de dados e autenticação.
-## Lodash
-[Lodash](https://lodash.com/docs/4.17.4)
+### Lodash
+[Lodash](https://lodash.com/docs/4.17.4) 
 
-## Redux
+### Redux
 Usamos [Redux](http://redux.js.org/) para gerenciar o estado da aplicação e [Redux-thunk](https://github.com/gaearon/redux-thunk) para criar ações asincronas.
 
-## react-native-vector-icons
+### react-native-vector-icons
 [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) é uma lib que dispõem centenas de icones.
 
-## react-native-ui-kitten
+### react-native-ui-kitten
 [react-native-ui-kitten](https://akveo.github.io/react-native-ui-kitten/#/home) é uma lib para facilitar a estilização de componentes, eles tem disponivel uma coleção de mais de 40 telas prontas para uso chamado [Kitten Tricks](https://github.com/akveo/kittenTricks)
 
-## react-native-navigation
+### react-native-navigation
 [react-native-navigation](https://github.com/wix/react-native-navigation) é uma implementação nativa de navegação para React-Native. React Native não possui um bom sistema de navegação por padrão, normalmente é necessário usar um lib para isso. [Referência](https://facebook.github.io/react-native/releases/next/docs/navigation.html)
 
 # ES6
